@@ -51,8 +51,8 @@ Your result should look similar to the following (the Recipes page also has a se
 --------------------------
 !["Expected Ouput"](./tech-check-b.PNG)
 ### Submission Instructions
-Once your program is complete, or if you run out of in-class time to complete the Tech Check, commit and push your code to GitHub with the commit message "End of Class"
-If you complete the Tech Check outside of class time, commit and push your subsequent code additions and changes with a message or "Ready for Marking"
+Once your program is complete, or if you run out of in-class time to complete the Tech Check, commit and push your code to GitHub with the commit message "end-of-class"
+If you complete the Tech Check outside of class time, commit and push your subsequent code additions and changes with a message or "ready-for-marking"
 
 ### Marking Scheme
 Final Grade | Requirement
